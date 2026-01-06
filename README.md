@@ -1,5 +1,4 @@
 ACAD-AI Backend API
-
 Overview
 
 The ACAD-AI Backend API powers an Online Examination Platform. It provides endpoints for:
