@@ -16,6 +16,7 @@ class ExamAttempt(models.Model):
     started_at = models.DateTimeField(db_index=True)
     submitted_at = models.DateTimeField(null=True, blank=True, db_index=True)
     score = models.PositiveIntegerField(default=0)
+    completed_at = models.DateTimeField(null=True, blank=True)
 
     class Meta:
         unique_together = ('student', 'exam')

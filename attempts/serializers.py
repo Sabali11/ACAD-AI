@@ -16,9 +16,9 @@ class StudentAnswerSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = StudentAnswer
-        fields = ['id', 'question_id', 'selected_option_id', 'answer_text']  
+        fields = ['id', 'question_id', 'selected_option_id', 'text_answer']  
 
 class ExamAttemptSerializer(serializers.ModelSerializer):
     class Meta:
         model = ExamAttempt
-        fields = ['id', 'student', 'exam', 'score', 'started_at', 'completed_at']
+        fields = ['id', 'student', 'exam', 'score', 'started_at']
